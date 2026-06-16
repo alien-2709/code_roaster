@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,
+     initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CODE ROASTER</title>
+</head>
+<body>
+    <header>
+    <h1>CODE ROASTER</h1>
+</header>
+<div class="container">
+    <div class = "control-section">
+        <select id="roastLevelSelect">
+            <option value="mild">Mild Roast</option>
+            <option value="medium">Medium Roast</option>
+            <option value="hot">Hot Roast</option>
+        </select>
+    <select id="languageSelect">
+        <option value="python">Python</option>
+        <option value="javascript">JavaScript</option>
+        <option value="java">Java</option>
+        <option value="cpp">C++</option>
+    </select>
+    </div>
+    <div class="input-section">
+        <textarea id="codeInput" placeholder="Enter your code here..."></textarea>
+        <button id="roastButton">Roast My Code!</button>
+    </div>
+    <div id="roastOutput" class="output-section"></div>
+</div>
+
+
+<script src="script.js"></script> 
+</body>
+</html>
